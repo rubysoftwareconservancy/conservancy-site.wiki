@@ -1,5 +1,13 @@
-Welcome to the conservancy-site wiki!
+Welcome to the rubysoftwareconservancy wiki!
 
-## Resources
+Please use this wiki for information about `conservancy-site` as well as general information about Ruby Software Conservancy (RSC).
+
+## Conservancy Site
+
+TODO
+
+## Ruby Software Conservancy
+
+### Resources
 
 - [[Logos]]
