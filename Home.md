@@ -8,6 +8,10 @@ TODO
 
 ## Ruby Software Conservancy
 
+### Guides
+
+- [[Communication]]
+
 ### Resources
 
 - [[Logos]]
