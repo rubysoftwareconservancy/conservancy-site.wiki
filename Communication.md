@@ -7,6 +7,9 @@ We're still figuring out the best communication tech.
 ## Video Calling and Screen Sharing
 
 - Google Meet: limited to 1 hour free, but can make new meetings
+  - In July 2024, [Google One added benefits to Google Meet](https://support.google.com/meet/answer/10459644?hl=en)
+    - "Maximum call length - Users can have one-on-one calls and group calls for up to 24 hours."
+    - "Live stream Meet calls to YouTube - You can use Google Meet to Live stream a meeting publicly to YouTube."
 - Jitsi: New to us.  Good backup provider.
 - Signal: Haven't tried on desktop together
 - Skype: haven't tried together
