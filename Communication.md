@@ -1,8 +1,12 @@
 We're still figuring out the best communication tech.
 
+## Programming
+
+- [Github Codespaces](https://github.com/features/codespaces) (free tier gives 4 hours/day) and [tmate](https://tmate.io/) via `apt install tmate`
+
 ## Time Tracking
 
-- [Tomatoist](https://tomatoi.st/)
+- [Tomatoist](https://tomatoi.st/) - Shared timer
 
 ## Video Calling and Screen Sharing
 
