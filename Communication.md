@@ -4,6 +4,11 @@ We're still figuring out the best communication tech.
 
 - [Github Codespaces](https://github.com/features/codespaces) (free tier gives 4 hours/day) and [tmate](https://tmate.io/) via `apt install tmate`
 
+## Mockups/Wireframes
+
+- https://penpot.app/libraries-templates
+- https://pencil.evolus.vn/Stencils-Templates.html
+
 ## Time Tracking
 
 - [Tomatoist](https://tomatoi.st/) - Shared timer
