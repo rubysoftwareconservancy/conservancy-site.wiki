@@ -1,3 +1,5 @@
+- https://github.com/rubysoftwareconservancy/conservancy-site/issues/8
+- https://github.com/rubysoftwareconservancy/conservancy-site/pull/16/files
 - https://www.benjaminoakes.com/2015/12/06/combating-the-lava-layer-anti-pattern-with-rolling-refactoring/
 - https://lostechies.com/jimmybogard/2015/01/15/combating-the-lava-layer-anti-pattern-with-rolling-refactoring/
 - https://en.wikipedia.org/wiki/Jim_Weirich
