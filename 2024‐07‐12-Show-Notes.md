@@ -3,3 +3,4 @@
 - https://en.wikipedia.org/wiki/Jim_Weirich
 - https://www.legacy.com/us/obituaries/name/john-hirbour-jr-obituary?id=55092385
 - https://github.com/octokit/octokit.rb
+- https://github.com/mislav/hub
