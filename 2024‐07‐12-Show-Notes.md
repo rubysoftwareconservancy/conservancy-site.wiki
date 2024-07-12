@@ -2,3 +2,4 @@
 - https://lostechies.com/jimmybogard/2015/01/15/combating-the-lava-layer-anti-pattern-with-rolling-refactoring/
 - https://en.wikipedia.org/wiki/Jim_Weirich
 - https://www.legacy.com/us/obituaries/name/john-hirbour-jr-obituary?id=55092385
+- https://github.com/octokit/octokit.rb
